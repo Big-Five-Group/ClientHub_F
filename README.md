@@ -1,73 +1,78 @@
-# React + TypeScript + Vite
+<h1 align="center">🔮 ClientHub — Painel Corporativo e Gestão de Clientes</h1>
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<p align="center">
+  O <strong>ClientHub</strong> é uma plataforma moderna de gestão corporativa projetada para centralizar o controle de dados, monitorar métricas operacionais e gerenciar carteiras de clientes em um ambiente unificado.
+</p>
 
-Currently, two official plugins are available:
+## 👥 Equipe do Projeto
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+O ClientHub foi idealizado e construído através do esforço colaborativo de:
 
-## React Compiler
+Eduarda Aleixo — POO (Product Owner)<br>
+Julio Aguiar — Scrum Master<br>
+Jean Pedro — Desenvolvedor e Tester<br>
+Laís Sousa — Desenvolvedora<br>
+Wadssa Wacemberg — Documentação e Pesquisa
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🎯 Objetivo
 
-## Expanding the ESLint configuration
+O projeto foi construído para fornecer uma interface administrativa de alta usabilidade e performance, simulando um ecossistema SaaS (Software as a Service) real focado na autonomia e inteligência operacional de equipes de administração.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🚀 Sobre o Projeto
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+O ClientHub conta com uma estética futurista em *dark mode* construída com gradientes em tons de cian, púrpura e rosa neon. O sistema é uma SPA (Single Page Application) que garante uma transição instantânea entre as telas, priorizando a organização de dados densos e flexibilidade em qualquer tamanho de tela.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+- 📱 Interface com responsividade total (Mobile-First)
+- 📊 Painel analítico com indicadores de retenção e volume de contas
+- 🗃️ Tabela dinâmica com listagem, status e tratamento de planos
+- 🖼️ Tratamento preventivo de erros de carregamento de mídia (*image fallbacks*)
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## 🛠️ Tecnologias Utilizadas
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,ts,tailwind,git" height="40px" />
+</p>
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+- **React:** Componentização avançada e gerenciamento de estados eficientes
+- **TypeScript:** Tipagem estática para maior segurança e previsibilidade do código
+- **Tailwind CSS (v4):** Estilização utilitária moderna de altíssima performance
+- **React Router:** Roteamento dinâmico e navegação interna fluida
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## ⚙️ Funcionalidades
+
+- **Navegação Inteligente:** Navbar fixa com efeito *backdrop blur* (desfoque de fundo) e menu mobile responsivo animado.
+- **Painel de Clientes (Dashboard):** Cards de métricas com indicadores (Total de Clientes, Contas Ativas, Taxa de Retenção) e tabela com ações de gerenciamento (Editar e Excluir).
+- **Fluxos de Cadastro e Login:** Formulários estilizados com tratamento nativo de inputs, foco visual ativo e botões com efeitos de transição.
+- **Seção Institucional Dinâmica:** Grid detalhando a Missão, Visão e Valores da plataforma, além do carrossel da equipe técnica com renderização baseada nas iniciais do membro caso a imagem falhe.
+
+## 💡 Diferenciais Técnicos
+
+- **Arquitetura Baseada em Componentes:** Reaproveitamento total de estruturas como a Navbar e o Footer com atualização automática de ano via JS.
+- **Tailwind v4 Engine:** Uso otimizado da nova especificação de estilização baseada na diretiva `@import "tailwindcss"`.
+- **Tratamento de Estado Robusto:** Controle refinado de menus móveis (`useState`) e dicionários de erro para manipulação dinâmica de imagens quebradas.
+- **Acessibilidade e Semântica:** Uso correto de tags estruturais e suporte a transbordamento horizontal seguro para visualização de tabelas em telas pequenas.
+
+## 📂 Estrutura de Pastas
+
+```text
+src/
+├── assets/
+│   └── [Imagens da Equipe].webp
+├── components/
+│   ├── footer/
+│   │   └── footer.tsx
+│   └── navbar/
+│       └── navbar.tsx
+├── cadastro/
+│   └── cadastro.tsx
+├── home/
+│   └── home.tsx
+├── login/
+│   └── login.tsx
+├── produtos/
+│   └── produto.tsx
+├── sobre/
+│   └── sobre.tsx
+├── index.css
+├── main.tsx
+└── App.tsx
